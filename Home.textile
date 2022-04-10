@@ -1,0 +1,8 @@
+Welcome to the tp03-2022-gudiino wiki!
+
+¿Qué es una wiki?
+Sistema de trabajo informático utilizado en los sitios web.
+
+¿para que suele usarse?
+Los usuarios modifican o crean su contenido de forma rápida y sencilla.
+Las wikis son parte de los repositorios Gift, de manera que puedes hacer cambios localmente y subirlos a tu repositorio mediante un flujo de trabajo de Git.
